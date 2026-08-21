@@ -1,0 +1,20 @@
+protected internal:-
+
+union of protected and internal
+"either condition is enough"
+
+public class Animal
+{
+    protected internal string Name = "cat";
+}
+----------------------------
+private protected:-
+
+intersection of private and protected 
+"both conditions must be true"
+
+
+public class Animal
+{
+    private protected string Name = "cat";
+}
